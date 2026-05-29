@@ -1,0 +1,13 @@
+Esta ruta utiliza el método `POST` para recibir información enviada por un usuario.
+ En este caso, la ruta `/reporte` recibe un mensaje desde `req.body.mensaje` y luego responde
+  en formato JSON indicando que el reporte fue recibido correctamente junto con el mensaje
+   enviado.
+
+La línea `app.post('/reporte')` crea una ruta para enviar datos al servidor.
+ Después, `req.body.mensaje` obtiene el mensaje enviado por el usuario y `res.json()` devuelve
+  una respuesta en formato JSON con el estado y el contenido del mensaje.
+
+En una aplicación comunitaria, esta ruta podría servir para que los usuarios envíen reportes,
+ quejas, sugerencias o alertas sobre situaciones importantes en la comunidad. Por ejemplo, una
+  persona podría reportar daños en una vía, problemas de seguridad o actividades comunitarias, 
+  y el servidor recibiría esa información para gestionarla.
