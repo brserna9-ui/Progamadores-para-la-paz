@@ -1,0 +1,12 @@
+REFLEXIÓN SEMANA 4
+Es importante que las comunidades y las iniciativas ciudadanas puedan crear sus propias herramientas
+tecnológicas porque así pueden responder de manera más directa a las necesidades reales de las personas.
+ Tecnologías abiertas como Node.js permiten desarrollar proyectos accesibles sin depender completamente 
+ de grandes empresas o programas costosos. Además,
+ facilitan el aprendizaje y motivan la participación de más personas en el entorno digital.
+ Cuando una comunidad desarrolla sus propias soluciones tecnológicas,
+  también fortalece la colaboración, la creatividad y la autonomía digital. Esto permite que las personas compartan ideas,
+  trabajen en conjunto y encuentren soluciones a problemas comunes.
+  Asimismo, las tecnologías abiertas promueven la inclusión digital y el acceso al conocimiento para más usuarios.
+   En muchos casos, estas herramientas ayudan a mejorar la comunicación, la organización y el apoyo entre los miembros de una comunidad.
+  Por ello, el uso de tecnologías abiertas es fundamental para impulsar el desarrollo social y la participación ciudadana.
