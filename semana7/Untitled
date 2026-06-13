@@ -1,0 +1,10 @@
+ "id": 1,
+        "tipo": "Infraestructura",
+        "descripcion": "Daño en la via secundaria"
+    },
+    {
+        "id": 2,
+        "tipo": "Infraestructura",
+        "descripcion": "Daño en las tuberias del agua"
+    }
+]

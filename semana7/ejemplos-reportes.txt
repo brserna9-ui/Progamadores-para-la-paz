@@ -1,0 +1,22 @@
+Esto es lo que me aperece al realizar la petición gett
+
+        "id": 1,
+        "tipo": "Infraestructura",
+        "descripcion": "Daño en alumbrado público"
+    },
+    {
+        "id": 2,
+        "tipo": "Infraestructura",
+        "descripcion": "Daño en la agua "
+    }
+]Ejemplo 2
+ "id": 1,
+        "tipo": "Infraestructura",
+        "descripcion": "Daño en la via secundaria"
+    },
+    {
+        "id": 2,
+        "tipo": "Infraestructura",
+        "descripcion": "Daño en las tuberias del agua"
+    }
+]

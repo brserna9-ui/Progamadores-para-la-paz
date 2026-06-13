@@ -1,0 +1,8 @@
+Es importante que las comunidades puedan registrar y consultar reportes o incidencias 
+en una plataforma tecnológica porque facilita la comunicación y la participación de los
+ ciudadanos en la solución de problemas comunes. Al registrar la información de forma organizada,
+  se pueden identificar necesidades, hacer seguimiento a los casos y tomar decisiones más 
+  rápidas y efectivas. Además, consultar los reportes permite conocer qué situaciones ya han sido 
+  informadas, evitando duplicidades y promoviendo la transparencia. De esta manera, la tecnología 
+  contribuye a fortalecer la colaboración entre la comunidad y las organizaciones responsables de
+   atender las incidencias.
