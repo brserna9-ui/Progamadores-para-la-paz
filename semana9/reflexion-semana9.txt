@@ -1,0 +1,12 @@
+Es importante que las plataformas tecnológicas que utilizan las
+ comunidades funcionen de manera estable y segura en un servidor
+  porque muchas personas dependen de ellas para comunicarse,
+   compartir información y participar en actividades colectivas.
+    Si la plataforma presenta fallas frecuentes o problemas de seguridad,
+     los usuarios pueden perder confianza y dejar de utilizarla.
+
+Además, la seguridad ayuda a proteger los datos y la información compartida por la comunidad,
+ evitando accesos no autorizados o pérdidas de información. Por otro lado,
+  la estabilidad garantiza que el servicio esté disponible cuando las personas lo necesiten. 
+  En conjunto, estos aspectos permiten que la plataforma sea confiable,
+   útil y capaz de apoyar los objetivos de la comunidad de manera continua.
