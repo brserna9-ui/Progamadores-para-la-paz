@@ -1,0 +1,6 @@
+En la prueba que hice del post esto me respondio
+
+    "estado": "Datos recibidos",
+    "nombre": "Maria",
+    "mensaje": "Hola comunidad"
+}
