@@ -1,0 +1,8 @@
+1. Proteger contraseñas
+2. No compartir credenciales
+3. Mantener software actualizado
+1. Utilizar contraseñas seguras y diferentes para cada cuenta, combinando letras, números y símbolos.
+
+2. Mantener el sistema operativo y los programas actualizados para corregir vulnerabilidades de seguridad.
+
+3. No abrir enlaces ni descargar archivos de fuentes desconocidas, ya que pueden contener virus o intentos de robo de información.
