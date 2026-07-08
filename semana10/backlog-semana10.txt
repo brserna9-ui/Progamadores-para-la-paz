@@ -1,0 +1,15 @@
+
+1. Alta prioridad
+Como ciudadano quiero registrar una incidencia para informar un problema y dejar evidencia del caso.
+
+2. Alta prioridad
+Como coordinador quiero recibir una alerta en Telegram cuando se registre un nuevo reporte para revisarlo rápidamente.
+
+3. Prioridad media
+Como miembro del equipo quiero consultar los reportes registrados para hacer seguimiento y verificar su estado.
+
+4. Prioridad media
+Como coordinador quiero actualizar el estado de cada reporte para mantener informada a la comunidad sobre el avance de las soluciones.
+
+5. Prioridad baja
+Como ciudadano quiero consultar el estado de mi reporte para saber si ya fue revisado o está en proceso de solución.

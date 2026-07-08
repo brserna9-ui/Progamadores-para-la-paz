@@ -1,0 +1,8 @@
+Las metodologías ágiles, la automatización y canales como Telegram ayudan a organizar mejor una
+ comunidad o un proceso de participación ciudadana porque facilitan la planificación de las tareas,
+  permiten dar seguimiento a los reportes y mejoran la comunicación entre los miembros del equipo.
+   Además,
+    la automatización reduce el tiempo dedicado a tareas repetitivas
+    y Telegram permite enviar notificaciones rápidas sobre nuevas incidencias o actividades importantes.
+     Sin embargo, estas herramientas deben utilizarse de forma responsable para proteger la información
+      de los ciudadanos y garantizar que siempre exista supervisión humana en la toma de decisiones.
