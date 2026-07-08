@@ -1,0 +1,8 @@
+El login es el proceso mediante el cual una aplicación verifica la identidad de un usuario antes 
+de permitirle acceder a determinadas funciones. Gracias al inicio de sesión, cada persona puede 
+ingresar con su cuenta y utilizar únicamente las opciones que le corresponden según su rol. Algunas 
+rutas deben estar protegidas porque contienen información privada o permiten realizar acciones importantes,
+ como modificar o eliminar datos. Si cualquier persona pudiera acceder a ellas, la seguridad de la plataforma
+  estaría en riesgo. Por esta razón, no se deben exponer públicamente contraseñas,
+   documentos de identidad, teléfonos, direcciones, claves de acceso, tokens, 
+   datos personales ni otra información sensible de la comunidad.

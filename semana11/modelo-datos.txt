@@ -1,0 +1,29 @@
+Modelo de datos para una plataforma comunitaria
+
+Entidad: Reporte
+
+Campos principales:
+
+ id
+ titulo
+ descripcion
+ fecha
+ estado
+
+Propósito:
+Guardar los reportes o incidencias registrados por los ciudadanos para dar seguimiento a los problemas de la comunidad.
+
+---
+
+Entidad: Usuario
+
+Campos principales:
+
+ id
+ nombre
+ correo
+ rol
+ fecha_registro
+
+Propósito:
+Almacenar la información básica de los usuarios que participan en la plataforma, permitiendo identificar quién crea o administra los reportes de forma segura.
