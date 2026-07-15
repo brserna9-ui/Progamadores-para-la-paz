@@ -1,0 +1,7 @@
+Flujo del sistema Petición en 3 Clik
+1. Un ciudadano ingresa a la plataforma y crea una nueva causa con un título y una descripción.
+2. La información de la causa se registra y se almacena en la base de datos.
+3. La causa aparece en la lista de causas disponibles para que otros ciudadanos puedan verla.
+4. Los ciudadanos interesados apoyan la causa mediante el botón de apoyo.
+5. El sistema registra cada apoyo y actualiza automáticamente el contador de apoyos.
+6. Cuando la causa alcanza los apoyos necesarios, el sistema genera un documento PDF con la petición para presentarla ante la entidad correspondiente.
